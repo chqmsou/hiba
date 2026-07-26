@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-terminal: "VT323", monospace;
+  --font-display: "Cormorant Garamond", serif;
+}
+
+html,
+body {
+  background-color: #030303;
+  color: #eeeeee;
+  overscroll-behavior: none;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #5c1a2b #030303;
+}
+
+::selection {
+  background: #8b0000;
+  color: #eeeeee;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
